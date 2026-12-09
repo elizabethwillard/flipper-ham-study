@@ -1,0 +1,16 @@
+# For details & more options, see documentation/AppManifests.md in firmware repo
+
+App(
+    appid="ham_study",  # Must be unique across the Flipper Apps Catalog
+    name="Ham Study",
+    apptype=FlipperAppType.EXTERNAL,
+    entry_point="ham_study_app",
+    requires=["gui"],
+    stack_size=4 * 1024,
+    fap_category="Tools",
+    fap_version="0.1",
+    fap_icon="ham_study.png",  # 10x10 1-bit PNG
+    fap_description="Offline ham radio study guide and reference",
+    fap_author="elizabethwillard",
+    fap_weburl="https://github.com/elizabethwillard/flipper-ham-study",
+)

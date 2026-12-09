@@ -1,0 +1,15 @@
+## Draft Apps Catalog manifest. Copy to
+## applications/Tools/ham_study/manifest.yml in a fork of
+## flipperdevices/flipper-application-catalog when ready to submit.
+## Name, id, category, version, author and icon come from application.fam.
+sourcecode:
+  type: git
+  location:
+    origin: https://github.com/elizabethwillard/flipper-ham-study.git
+    commit_sha: REPLACE_WITH_FULL_COMMIT_SHA
+short_description: Offline ham radio study guide and reference
+description: "@README.md"
+changelog: "@./docs/changelog.md"
+## Unmodified screenshots taken with qFlipper
+screenshots:
+  - screenshots/ss0.png

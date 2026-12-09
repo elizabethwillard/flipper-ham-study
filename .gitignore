@@ -53,3 +53,12 @@ dkms.conf
 
 # debug information files
 *.dwo
+
+# Flipper / ufbt
+dist/
+.vscode/
+.clang-format
+.clangd
+.editorconfig
+.env
+.ufbt
